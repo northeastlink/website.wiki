@@ -1,0 +1,4 @@
+## December 2016
+* 17 December - '[ North East Link to shift 25,000 rail passengers a day to cars, says Andrews government report ](http://www.theage.com.au/victoria/north-east-link-to-shift-25000-rail-passengers-a-day-to-cars-says-andrews-government-report-20161216-gtchfm.html)'
+* 12 December - [ Sorry, folks, the North-East link won't solve congestion problems ](http://www.theage.com.au/comment/north-east-link-the-latest-reason-you-cant-have-your-train-line-20161211-gt8ylo.html)
+* 11 December - [North-east link: Multi-billion-dollar Melbourne road project to create 5,000 jobs, Government says](http://www.abc.net.au/news/2016-12-11/north-east-link-multi-billion-dollar-melbourne-road-project/8110168)
